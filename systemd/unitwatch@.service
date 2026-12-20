@@ -1,0 +1,7 @@
+[Unit]
+Description=unitwatch OnFailure alert for %i
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /usr/local/bin/unitwatch.py --config /etc/unitwatch/config.json --unit %i

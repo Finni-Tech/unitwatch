@@ -1,0 +1,13 @@
+{
+  "interval_seconds": 30,
+  "log_lines": 15,
+  "units": [
+    "caddy",
+    "docker",
+    "postgresql",
+    "ssh"
+  ],
+  "discord_webhook_url": "https://discord.com/api/webhooks/DEINE_ID/DEIN_TOKEN",
+  "telegram_bot_token": "",
+  "telegram_chat_id": ""
+}

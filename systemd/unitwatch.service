@@ -1,0 +1,13 @@
+[Unit]
+Description=unitwatch systemd Crash Watchdog Daemon
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /usr/local/bin/unitwatch.py --config /etc/unitwatch/config.json
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
